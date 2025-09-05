@@ -1,6 +1,6 @@
 # Cristian García López
 
-Valencia, Spain | [cite_start]+34 692 439 717 [cite_start]| crilop1995@gmail.com | [cite_start][LinkedIn](https://www.linkedin.com/in/cristian-gl-wd)
+Valencia, Spain | [cite_start]+34 692 439 717 [cite_start]| cristian.gl.wd@gmail.com | [cite_start][LinkedIn](https://www.linkedin.com/in/cristian-gl-wd)
 
 ---
 
